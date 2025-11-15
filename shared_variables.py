@@ -1,0 +1,10 @@
+# Parameters
+DATASET_FOLDER = "dataset"
+BATCH_SIZE = 32
+VALIDATION_SPLIT = 0.2
+TFLITE_FILE_NAME = "model.tflite"
+IMG_DIMENSIONS = (128, 128)
+LABELS_FILE_NAME = "labels.txt"
+EPOCHS = 10
+SEED = 42
+DEBUG = False
